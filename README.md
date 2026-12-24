@@ -55,6 +55,7 @@
 | --- | --- | --- | --- |
 | 1 | [`01-dsm-btrfs-shr/`](01-dsm-btrfs-shr/) | `checklist.md` | Btrfs·SHR 첫 단추 점검 체크리스트 — Btrfs 체크섬·스냅샷 확인, SHR vs RAID 5 용량 계산, UPS·백업 기본 원칙, 5분 점검표 |
 | 2 | [`02-model-selection-cpu-ecc-igpu/`](02-model-selection-cpu-ecc-igpu/) | `checklist.md` | 모델 선택의 진실 체크리스트 — DS725+·925+·1525+·1825+ & neo+ 스펙 비교, iGPU·트랜스코딩 분리 기준, ECC/비ECC 혼용 주의점 |
+| 3 | [`03-first-boot-dsm-admin-quickconnect/`](03-first-boot-dsm-admin-quickconnect/) | `checklist.md` | 첫 부팅·DSM 설치 체크리스트 — admin 비활성화 확인, 자동 업데이트 정책, QuickConnect vs Tailscale 트레이드오프, 최소 권한 잠금 |
 
 새 회차 글과 함께 폴더가 추가됩니다. 예정된 예제 폴더는 글 발행 후 이 표에 올라옵니다.
 
